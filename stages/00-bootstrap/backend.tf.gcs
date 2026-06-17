@@ -1,0 +1,8 @@
+# Sau lần apply đầu: copy nội dung này đè vào backend.tf, thay <STATE_BUCKET>,
+# rồi chạy `terraform init -migrate-state` để đẩy state local lên GCS.
+terraform {
+  backend "gcs" {
+    bucket = "<STATE_BUCKET>"
+    prefix = "bootstrap"
+  }
+}

@@ -1,0 +1,9 @@
+org_id          = "123456789012"
+billing_account = "ABCDEF-123456-7890AB"
+prefix          = "example"
+project_suffix  = "a1b2" # đổi thành chuỗi ngẫu nhiên của bạn
+default_region  = "asia-northeast1"
+
+terraform_sa_impersonators = [
+  "group:gcp-org-admins@example.com",
+]

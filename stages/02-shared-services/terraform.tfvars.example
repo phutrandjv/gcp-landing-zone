@@ -1,0 +1,13 @@
+billing_account  = "ABCDEF-123456-7890AB"
+prefix           = "example"
+project_suffix   = "a1b2"
+default_region   = "asia-northeast1"
+shared_folder_id = "000000000000" # output top_level_folders["common"] (số) từ stage 01
+
+subnets = [
+  {
+    name          = "subnet-an1-main"
+    region        = "asia-northeast1"
+    ip_cidr_range = "10.10.0.0/20"
+  }
+]
